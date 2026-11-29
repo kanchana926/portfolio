@@ -33,7 +33,7 @@ export const hero = {
     secondary: { label: "Contact Me", target: "contact" },
   },
   stats: [
-    { value: "4", label: "MAJOR PROJECTS" },
+    { value: "5", label: "MAJOR PROJECTS" },
     { value: "8", label: "CERTIFICATIONS" },
     { value: "2028", label: "EXPECTED GRADUATION" },
   ],
@@ -79,7 +79,7 @@ export const about = {
     tag: "KANCHANA · COLOMBO",
   },
   stats: [
-    { value: "4", label: "Major Projects" },
+    { value: "5", label: "Major Projects" },
     { value: "8", label: "Certifications" },
     { value: "2028", label: "Grad Year" },
   ],
