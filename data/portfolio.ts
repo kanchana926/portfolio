@@ -124,7 +124,7 @@ export const education = {
       title: "G.C.E. Advanced Level (A/L) — Commerce Stream",
       place: "Sivali Central College, Rathnapura",
       details: [
-        "Achieved 3 'A' Passes",
+        "Achieved 3 'A' Passes With 1.9442 Z-Score",
         "District Rank: 47 (Rathnapura District)",
       ],
     },
