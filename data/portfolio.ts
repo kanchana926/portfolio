@@ -184,6 +184,20 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+
+  
+ {
+  slug: "kemago",
+  title: "KemaGo — Sri Lankan Food Ordering App",
+  tags: ["UI/UX Design", "Figma", "Personal Project"],
+  description:
+    "A customer-focused food ordering application concept designed to make ordering Sri Lankan food simple and convenient. Features restaurant discovery, food categories, detailed menus, shopping cart management, checkout, multiple payment options, and real-time order tracking.",
+  stack: ["UI/UX Design", "Wireframing", "Figma Prototyping"],
+  figma: "https://www.figma.com/proto/SX6KbEvDyaiOpIqtnaKtop/KemaGo-%E2%80%93Food-Odering-App?node-id=4-9&p=f&t=TSuGYl469mHdnXzH-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=4%3A9",
+  image: "/projects/KemaGo.jpg",
+  imageAlt: "KemaGo Sri Lankan food ordering app displayed on laptop and smartphone",
+},
+
 {
     slug: "marklens",
     title: "MarkLens — Exam Performance Improvement System",
