@@ -6,7 +6,7 @@ import SectionHead from "./SectionHead";
 export default function About() {
   return (
     <section id="about" className="py-24">
-      <SectionHead flowTag={about.flowTag} heading={about.heading} />
+      <SectionHead heading={about.heading} />
 
       <div className="grid gap-9 md:grid-cols-[320px_1fr] md:items-start">
         <ScrollReveal>
