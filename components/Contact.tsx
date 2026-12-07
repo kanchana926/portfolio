@@ -6,7 +6,6 @@ export default function Contact() {
     <section id="contact" className="py-24">
       <div className="grid gap-6 md:grid-cols-[1.2fr_1fr]">
         <ScrollReveal>
-          <div className="flow-tag">{contact.flowTag}</div>
           <h2 className="font-heading text-[clamp(30px,5vw,46px)] leading-[1.1] text-text">
             {contact.heading}
           </h2>
