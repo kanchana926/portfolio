@@ -13,11 +13,8 @@ export default function CursorSpotlight() {
     if (isCoarsePointer) return;
 
     const handleMove = (e: MouseEvent) => {
-      const rect = el.getBoundingClientRect();
-      const x = ((e.clientX - rect.left) / rect.width) * 100;
-      const y = ((e.clientY - rect.top) / rect.height) * 100;
-      el.style.setProperty("--sx", `${x}%`);
-      el.style.setProperty("--sy", `${y}%`);
+      el.style.setProperty("--sx", `${e.clientX}px`);
+      el.style.setProperty("--sy", `${e.clientY}px`);
     };
 
     window.addEventListener("mousemove", handleMove);
@@ -28,10 +25,10 @@ export default function CursorSpotlight() {
     <div
       ref={ref}
       aria-hidden="true"
-      className="pointer-events-none absolute inset-0 z-[1] transition-[background] duration-150 ease-out"
+      className="pointer-events-none fixed inset-0 z-[1] h-screen w-screen transition-[background] duration-150 ease-out"
       style={{
         background:
-          "radial-gradient(520px circle at var(--sx, 50%) var(--sy, 30%), rgba(56,163,165,0.08), rgba(87,204,153,0.05) 45%, transparent 65%)",
+          "radial-gradient(520px circle at var(--sx, 50vw) var(--sy, 30vh), rgba(56,163,165,0.08), rgba(87,204,153,0.05) 45%, transparent 65%)",
       }}
     />
   );
