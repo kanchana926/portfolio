@@ -46,15 +46,6 @@ export default function Hero() {
       <CursorSpotlight />
 
       <div className="relative z-[2] max-w-[720px]">
-        <motion.div
-          initial={reduced ? false : { opacity: 0, y: -6 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6 }}
-          className="flow-tag"
-        >
-          {hero.eyebrow}
-        </motion.div>
-
         <h1 className="font-heading text-[clamp(46px,10vw,84px)] leading-[0.98] tracking-[-0.025em] text-[#f4fef5]" style={{ textShadow: "0 0 60px rgba(56,163,165,0.12)" }}>
           <motion.span
             initial={reduced ? false : "hidden"}
