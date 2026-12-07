@@ -6,7 +6,6 @@ export default function Skills() {
   return (
     <section id="skills" className="py-24">
       <SectionHead
-        flowTag="Process 02 — Skills"
         heading="What I work with"
         lead="The tools and methods behind requirements gathering, system design, and delivery."
       />
