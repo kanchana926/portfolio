@@ -6,9 +6,6 @@ export default function SoftSkills() {
     <section id="soft-skills" className="relative py-20 md:py-28">
       <div className="mx-auto max-w-[1120px] px-5 md:px-8">
         <ScrollReveal>
-          <span className="mb-3 block font-mono text-xs uppercase tracking-[0.14em] text-[#5aa1d1]">
-            Interpersonal — Competencies
-          </span>
           <h2 className="font-heading text-3xl tracking-[-0.02em] text-text md:text-4xl">
             Soft Skills
           </h2>
