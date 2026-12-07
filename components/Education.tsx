@@ -6,7 +6,6 @@ import Certificates from "./Certificates";
 export default function Education() {
   return (
     <section id="education" className="py-24">
-      <SectionHead flowTag={education.flowTag} heading={education.heading} lead={education.lead} />
 
       <ScrollReveal>
         {education.timeline.map((item) => (
