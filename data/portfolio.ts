@@ -24,7 +24,7 @@ export const resume = {
 };
 
 export const hero = {
-  eyebrow: "External Entity — Source",
+
   firstName: "Kanchana",
   lastName: "Witharana",
   lead: "I turn business processes into working systems — gathering requirements, designing the interface, and building the logic that connects them. Currently studying Business Information Systems in Colombo, Sri Lanka.",
@@ -71,7 +71,7 @@ export const socialLinks = {
 };
 
 export const about = {
-  flowTag: "Process 01 — About",
+
   heading: "Where business meets ICT",
   photo: {
     src: "/images/portrait.jpg",
@@ -105,7 +105,7 @@ export const about = {
 };
 
 export const education = {
-  flowTag: "Data Store — Records",
+
   heading: "Education & Certifications",
   lead: "Formal study and self-directed learning, stored and referenced throughout every project.",
   timeline: [
