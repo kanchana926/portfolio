@@ -5,7 +5,7 @@ import SectionHead from "./SectionHead";
 export default function Leadership() {
   return (
     <section id="leadership" className="py-24">
-      <SectionHead flowTag="Process 04 — Beyond the Desk" heading="Leadership & Creative Work" />
+      <SectionHead  heading="Leadership & Creative Work" />
 
       <div className="grid gap-[18px] md:grid-cols-3">
         {leadership.map((item, i) => (
