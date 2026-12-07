@@ -24,7 +24,6 @@ export const resume = {
 };
 
 export const hero = {
-
   firstName: "Kanchana",
   lastName: "Witharana",
   lead: "I turn business processes into working systems — gathering requirements, designing the interface, and building the logic that connects them. Currently studying Business Information Systems in Colombo, Sri Lanka.",
@@ -71,7 +70,6 @@ export const socialLinks = {
 };
 
 export const about = {
-
   heading: "Where business meets ICT",
   photo: {
     src: "/images/portrait.jpg",
@@ -105,7 +103,6 @@ export const about = {
 };
 
 export const education = {
-
   heading: "Education & Certifications",
   lead: "Formal study and self-directed learning, stored and referenced throughout every project.",
   timeline: [
@@ -118,7 +115,7 @@ export const education = {
         "Business analysis, system development, and project management",
         "UI/UX design — user research, wireframing, prototyping, and interface design",
       ],
-    }, // <-- Added this closing brace & comma
+    },
     {
       period: "2023 (January)",
       title: "G.C.E. Advanced Level (A/L) — Commerce Stream",
@@ -132,9 +129,9 @@ export const education = {
 };
 
 export const certificates = [
-  { title: " User Experience Design Fundamentals", issuer: "IBM Skillbuild", year: "2026" },
-  {title: "Introduction to Figma", issuer: "Simplilearn SkillUp", year: "2026"},
-  {title: "Introduction to Graphic Design; Basics of UI/UX", issuer: "Simplilearn SkillUp", year: "2026"},
+  { title: "User Experience Design Fundamentals", issuer: "IBM Skillbuild", year: "2026" },
+  { title: "Introduction to Figma", issuer: "Simplilearn SkillUp", year: "2026" },
+  { title: "Introduction to Graphic Design; Basics of UI/UX", issuer: "Simplilearn SkillUp", year: "2026" },
   { title: "Agile Explorer", issuer: "IBM Skillbuild", year: "2026" },
   { title: "Project Management Fundamentals", issuer: "IBM Skillbuild", year: "2026" },
   { title: "Data Analytics Essentials", issuer: "Cisco Networking Academy", year: "2026" },
@@ -163,7 +160,7 @@ export const skills = [
     description: "How the work gets scoped and shipped.",
     tools: ["Agile", "Jira", "Requirements Gathering", "Data Analysis", "System Design", "Problem-Solving"],
   },
-    {
+  {
     title: "ERP Systems & Consulting",
     description: "Enterprise resource planning and core business operations.",
     tools: ["SAP S/4HANA", "ERP Consultant", "Business Process Integration"],
@@ -184,21 +181,18 @@ export type Project = {
 };
 
 export const projects: Project[] = [
-
-  
- {
-  slug: "kemago",
-  title: "KemaGo — Sri Lankan Food Ordering App",
-  tags: ["UI/UX Design", "Figma", "Personal Project"],
-  description:
-    "A customer-focused food ordering application concept designed to make ordering Sri Lankan food simple and convenient. Features restaurant discovery, food categories, detailed menus, shopping cart management, checkout, multiple payment options, and real-time order tracking.",
-  stack: ["UI/UX Design", "Wireframing", "Figma Prototyping"],
-  figma: "https://www.figma.com/proto/SX6KbEvDyaiOpIqtnaKtop/KemaGo-%E2%80%93Food-Odering-App?node-id=4-9&p=f&t=TSuGYl469mHdnXzH-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=4%3A9",
-  image: "/projects/KemaGo.jpg",
-  imageAlt: "KemaGo Sri Lankan food ordering app displayed on laptop and smartphone",
-},
-
-{
+  {
+    slug: "kemago",
+    title: "KemaGo — Sri Lankan Food Ordering App",
+    tags: ["UI/UX Design", "Figma", "Personal Project"],
+    description:
+      "A customer-focused food ordering application concept designed to make ordering Sri Lankan food simple and convenient. Features restaurant discovery, food categories, detailed menus, shopping cart management, checkout, multiple payment options, and real-time order tracking.",
+    stack: ["UI/UX Design", "Wireframing", "Figma Prototyping"],
+    figma: "https://www.figma.com/proto/SX6KbEvDyaiOpIqtnaKtop/KemaGo-%E2%80%93Food-Odering-App?node-id=4-9&p=f&t=TSuGYl469mHdnXzH-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=4%3A9",
+    image: "/projects/KemaGo.jpg",
+    imageAlt: "KemaGo Sri Lankan food ordering app displayed on laptop and smartphone",
+  },
+  {
     slug: "marklens",
     title: "MarkLens — Exam Performance Improvement System",
     tags: ["UI/UX Design", "Figma", "Group Project"],
@@ -212,7 +206,7 @@ export const projects: Project[] = [
   {
     slug: "eternal-bliss-planners",
     title: "Eternal Bliss Planners",
-    tags: ["UI/UX", "HTML/CSS","Group Project"],
+    tags: ["UI/UX", "HTML/CSS", "Group Project"],
     description:
       "An interactive wedding planning platform built around elegant, user-centered design. Couples and vendors manage events, bookings, and coordination in one place — designed for a smooth, personalized planning experience from first idea to the big day.",
     stack: ["Figma", "Wireframing", "Prototyping"],
@@ -223,7 +217,7 @@ export const projects: Project[] = [
   {
     slug: "ridepulse",
     title: "RidePulse — AI-Powered Public Transport System",
-    tags: ["AI / ML","Jira", "Group Project"],
+    tags: ["AI / ML", "Jira", "Group Project"],
     description:
       "A data-driven transport platform tackling revenue leakage and overcrowding. Real-time GPS tracking and digital ticketing feed LSTM-based models that forecast passenger demand — giving transit operators predictive, transparent decision-making instead of guesswork.",
     stack: ["Real-time GPS", "LSTM Forecasting", "Digital Ticketing"],
@@ -338,7 +332,6 @@ export const softSkills = [
 ];
 
 export const contact = {
-  flowTag: "Data Flow — Output",
   heading: "Let's build something.",
   lead: "Open to internships and collaborative projects where business analysis and ICT meet. Reach out any time.",
   links: [
